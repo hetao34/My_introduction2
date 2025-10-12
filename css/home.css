@@ -1,0 +1,206 @@
+html,body{
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+#main-body {
+	/* position: relative;
+	width: 100%;
+	height: auto;
+	overflow: hidden; */
+	 position: relative;
+ 	 width: 100%;
+  	 height: 100vh; /* 使用视口高度，确保容器高度等于屏幕高度 */
+  	 overflow: hidden; /* 隐藏超出容器的内容 */
+}
+
+.background-img {
+	/* width: 100%;
+	height: auto;
+	position: relative;
+	display: block;
+	z-index: 0; */
+	 position: absolute; /* 改为绝对定位，相对于父容器 */
+  	 top: 0;
+  	 left: 0;
+ 	 width: 100%;
+  	 height: 100%; /* 高度铺满父容器 */
+  	 object-fit: cover; /* 保持图片比例，裁剪多余部分以铺满容器 */
+  	 z-index: 0;
+}
+
+#main-body .my-content{
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	z-index: 1;
+}
+#main-body .my-content .my-information{
+	position: relative;
+	top: 2vw;
+	text-align: center;
+	align-items: center;
+	height: 100%; 
+	color: white;
+	animation: fadeIn 1.5s ease-in-out;
+}
+/* 最后添加，进入动效 */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(2vw); }
+	to { opacity: 1; transform: translateY(0); }
+}
+#main-body .my-content .my-information h2{
+	font-size: 3vw;
+	line-height: 5vw;
+	font-family: "宋体";
+	padding-top: 2vw;
+	padding-bottom: 2vw;
+}
+#main-body .my-content .my-information p{
+	font-size: 1.5vw;
+	line-height: 2.5vw;
+	font-family: "宋体";
+	line-height: 10px;
+}
+
+
+
+#main-body .my-content a img{
+	transition: transform 0.3s ease, filter 0.3s;
+}
+#main-body .my-content a img:hover {
+	transform: scale(1.1);
+	filter: brightness(1.1);
+ }
+#main-body .my-content .music img{
+	position: absolute;
+	top: 52vw;
+	left: 32vw;
+	width: 13vw;
+	height: 20vw;
+}
+#main-body .my-content .reading img{
+	position: absolute;
+	top: 42vw;
+	left: 53vw;
+	width: 10vw;
+	height: 9vw;
+}
+#main-body .my-content .photo img{
+	position: absolute;
+	top: 51vw;
+	left: 68vw;
+	height: 18vw;
+	width: 14vw;
+}
+#main-body .my-content .sport img{
+	position: absolute;
+	top: 52vw;
+	left: 10vw;
+	width: 16vw;
+	height: 18vw;
+}
+
+
+ /* 新增导航栏固定和背景样式 */
+.sidebar {
+    position: fixed; /* 固定定位，使其固定在顶部 */
+   top: 0; /* 距离顶部 0 像素 */
+   left: 0; /* 距离左侧 0 像素 */
+   right: 0; /* 距离右侧 0 像素，实现从左到右铺满 */
+   height: 60px; /* 自定义导航栏高度，可根据需求修改，比如80px */
+   background-color: rgba(238, 236, 210, 0.3); /* 透明绿色，rgba 最后一位是透明度，可调整 */
+   z-index: 999; /* 提高层级，避免被其他元素覆盖 */
+   display: flex; /* 用于导航栏内元素布局 */
+   align-items: center; /* 垂直居中导航栏内元素 */
+   padding: 0 20px; /* 导航栏内左右内边距，可调整 */
+}
+/* 导航栏内链接样式（假设导航栏内是<a>标签，可根据实际元素调整） */
+.sidebar a {
+   color: #ffffff; /* 自定义字体颜色，可修改为如red、blue等 */
+   font-size: 16px; /* 自定义字体大小，可修改为如18px等 */
+   text-decoration: none; /* 去除链接下划线，可选 */
+   margin-right: 20px; /* 链接之间的间距，可调整 */
+}
+
+/* 为了避免页面内容被固定的导航栏遮挡，给主要内容区域添加上边距（根据导航栏高度调整） */
+.main-content {
+   margin-top: 200px; /* 假设导航栏高度约 60px，可根据实际调整 */
+}
+
+
+
+
+
+/* 添加信息项样式 */
+.info-item {
+    display: flex;
+    justify-content: center; /* 保持整体居中 */
+    align-items: center;
+    margin: 5px 0;
+    width: auto; /* 改为自动宽度 */
+}
+
+.info-label {
+    min-width: 100px; /* 固定标签宽度 */
+    text-align: right; /* 标签右对齐 */
+    font-family: "宋体";
+	font-size: 1.0vw !important; 
+	font-weight: bold; 
+    color: white;
+    /* font-size: 1.8vw; */
+    margin-right: 10px; /* 标签和内容之间的间距 */
+}
+
+.info-content {
+    min-width: 120px; /* 固定内容宽度 */
+    text-align: left; /* 内容左对齐 */
+    font-family: "宋体";
+    color: white;
+    font-size: 1.2vw;
+}
+
+/* 确保整个信息区域居中 */
+.my-information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* 四个图标样式 */
+.icons-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.small-icon {
+  width: 30px;
+  /* height: 30px; */
+}
+
+/* 点击图标显示信息 */
+.icon-tooltip {
+	display: none;
+	position: absolute;
+	background-color: rgba(0, 0, 0, 0.8);
+	color: white;
+	padding: 10px;
+	border-radius: 4px;
+	margin-top: 10px;
+	z-index: 100;
+	max-width: 200px;
+}
+
+/* 点击图标后的文本信息提示框样式 */
+.icon-tooltip {
+	white-space: nowrap; /* 强制不换行 */
+	min-width: auto; /* 自动适应内容宽度 */
+	max-width: none; /* 取消最大宽度限制 */
+	/* 其他必要样式保持不变 */
+}

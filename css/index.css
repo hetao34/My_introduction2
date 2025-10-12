@@ -1,0 +1,129 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "微软雅黑";
+	/* background: url(../img/bk.jpeg) no-repeat center center fixed; */
+	background-size: cover;
+	overflow: auto;
+}
+#bkground{
+	padding-top: 100px;
+	text-align: center;
+}
+#bkground .my-information{
+	width: 400px;
+	height: auto;
+	margin: 0 auto;
+	padding: 250px 10px 250px 10px;
+	position: relative;
+	/* 设置透明度(最后一个参数) */
+	background: rgba(116, 120, 122, 0.5);
+	border-radius: 20px;
+}
+#bkground .my-information i{
+	background: url(../img/头像1.jpg)no-repeat center center;
+	background-size: cover;
+	width: 120px;
+	height: 120px;
+	display: inline-block;
+	border-radius: 50%;
+	border: 5px solid white;
+	/* 关键修改：使用绝对定位脱离文档流，不影响容器高度 */
+    position: absolute;
+    top: 30px; /* 负数越大，头像上移越多（原margin-top:-70px相当于top:-70px的效果） */
+    left: 50%; /* 水平居中 */
+    transform: translateX(-50%); /* 水平居中修正 */
+    margin-top: 0; /* 清除原margin影响 */
+}
+#bkground .my-information h3{
+	font-size: 25px;
+	color: white;
+	font-weight: 700;
+	line-height: 10px;
+	 /* margin-top: 20px; */
+	 position: absolute;
+    top: 180px; /* 负数越大，头像上移越多（原margin-top:-70px相当于top:-70px的效果） */
+    left: 50%; /* 水平居中 */
+    transform: translateX(-50%); /* 水平居中修正 */
+    margin-top: 0; /* 清除原margin影响 */
+	 
+}
+#bkground .my-information h4{
+	font-size: 15px;
+	color: white;
+	font-weight: 400;
+	padding-top: -50px;
+
+	margin-top: 15px; 
+	margin-bottom: 0; /* 仅通过margin-top控制与上方间距，下方间距由下一个p的margin-top决定，互不干涉 */
+} 
+#bkground .my-information h5{
+	font-size: 18px;
+	font-weight: 10;
+
+	color: white;
+	line-height: 10px;
+	padding-bottom: 20px;
+} 
+#bkground .my-information p{
+	font-size: 15px !important;
+	
+	/* 2. 自定义与上方控件的间距（margin-top负数值=上移，正数=下移，不影响其他元素） */
+    margin-top: 15px; 
+    /* 3. 行高（控制文字上下间距，按需调整，避免文字拥挤） */
+    line-height: 18px; 
+    /* 4. 宽度（可自定义，比如80%→75%/85%，不影响框框整体宽度） */
+    width: 75%; 
+    /* 原有基础样式保留（颜色、居中、水平居中） */
+    color: white;
+    text-align: center;
+    margin-left: auto; /* 配合margin-right实现水平居中，不受其他元素影响 */
+    margin-right: auto;
+    /* 清除可能的继承干扰（确保独立） */
+    padding: 0; /* 取消内边距，避免意外间距 */
+    margin-bottom: 0; /* 仅通过margin-top控制与上方间距，下方间距由下一个p的margin-top决定，互不干涉 */
+	
+}
+
+
+
+#bkground .my-information a {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  border: 3px solid white;
+  border-radius: 20px;
+  padding: 0px 0px;
+  position: absolute; /* 脱离文档流，不影响框的大小和其他元素 */
+  bottom: 50px; /* 控制a标签与框底部的距离（数值越大，离底部越远，即与网页底部间距越大） */
+  left: 50%; /* 水平居中 */
+  transform: translateX(-50%); /* 水平居中修正（抵消left:50%的偏移） */
+  margin-top: 0; /* 清除原有margin-top，避免干扰 */
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+#bkground .my-information a:hover {
+  background-color: white;
+  color: #8cc269;
+  transform: scale(1.05);
+}
+
+
+/* 新增：页面过渡容器样式（控制当前页右推） */
+.page-container {
+    position: fixed; /* 固定定位，确保动画全屏显示，不被其他元素干扰 */
+    top: 0;
+    left: 0;
+    width: 100vw; /* 占满屏幕宽度 */
+    height: 100vh; /* 占满屏幕高度 */
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1); /* 柔和缓动曲线 */
+    transform: translateX(0); /* 初始位置：居左显示 */
+}
+
+/* 新增：当前页右推退出的动画类 */
+.page-container.slide-out {
+    transform: translateX(100%); /* 向右推到屏幕外 */
+}
+
+

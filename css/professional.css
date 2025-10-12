@@ -1,0 +1,168 @@
+/* 水平滚动图片容器样式 */
+.image-scroll-container {
+  width: 100%;
+  overflow: hidden;
+  margin: 15px 0;
+  padding: 10px 0;
+}
+
+.image-track {
+  display: flex;
+  gap: 15px;
+  animation: scrollRight 20s linear infinite;
+  padding: 5px 0;
+}
+
+/* 滚动动画 */
+@keyframes scrollRight {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(calc(-280px * 4 - 15px * 3)); /* 计算一个周期的滚动距离 */
+  }
+}
+
+/* 鼠标悬停暂停滚动 */
+.image-scroll-container:hover .image-track {
+  animation-play-state: paused;
+}
+
+.image-track img {
+  vertical-align: middle; /* 图片垂直居中 */
+  object-fit: contain; /* 保持图片比例，避免拉伸（如果原图片比例不一） */
+}
+
+
+/* 页面整体背景（可选：如果需要外层留白） */
+body {
+    margin: 0;
+    padding: 20px; /* 页面边缘留白，可选 */
+    background-color: #f5f5f5; /* 外层背景色，与浅绿色背景图区分 */
+}
+
+/* 内容容器：承载浅绿色背景图和内边距 */
+.page-container {
+    /* 浅绿色背景图路径 */
+	  background-color: #8cc269;
+    /* 背景图不重复 */
+    background-repeat: no-repeat;
+    /* 背景图覆盖容器，保持比例 */
+    background-size: cover;
+    /* 背景图居中 */
+    background-position: center;
+    /* 内边距：内容与背景图边缘的距离（核心需求） */
+    padding: 40px; /* 可根据需要调整，数值越大间距越宽 */
+    /* 容器宽度：限制最大宽度，避免背景图拉伸变形 */
+    max-width: 1200px;
+    /* 容器居中 */
+    margin: 10px auto;
+    /* 可选：添加边框圆角，增强视觉效果 */
+    border-radius: 10px;
+    width: 100%;
+}
+
+
+ /* 临时添加图片相关样式（可迁移到 professional.css 中） */
+.img-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 15px 0;
+  }
+
+.skill-img {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  }
+
+.project-img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  margin: 10px 0;
+  }
+
+.skill-card {
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+	background-color: #e4ecdf;
+  }
+
+.project-item {
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  margin-bottom: 20px;
+	background-color: #cfe2c4;
+ }
+
+
+ 
+
+/* head */
+#intro {
+	width: 100%;
+}
+
+#intro .intro-content {
+	width: 1000px;
+	margin: 0 auto 34px;
+	padding: 24px 36px;
+	background-color: rgba(255, 255, 255, 0.85);
+	border-radius: 18px;
+	font-family: "微软雅黑";
+	box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+	color: #333;
+	text-align: center;
+}
+#intro .intro-content h2 {
+	color: #4c7737;
+	font-size: 30px;
+	margin-bottom: 12px;
+}
+#intro .intro-content p{
+	line-height: 24px;
+	font-size: 16px;
+}
+
+
+ /* 新增导航栏固定和背景样式 */
+.sidebar {
+    position: fixed; /* 固定定位，使其固定在顶部 */
+   top: 0; /* 距离顶部 0 像素 */
+   left: 0; /* 距离左侧 0 像素 */
+   right: 0; /* 距离右侧 0 像素，实现从左到右铺满 */
+   height: 60px; /* 自定义导航栏高度，可根据需求修改，比如80px */
+   background-color: rgba(237, 233, 184, 0.5); /* 透明绿色，rgba 最后一位是透明度，可调整 */
+   z-index: 999; /* 提高层级，避免被其他元素覆盖 */
+   display: flex; /* 用于导航栏内元素布局 */
+   align-items: center; /* 垂直居中导航栏内元素 */
+   padding: 0 20px; /* 导
+   航栏内左右内边距，可调整 */
+}
+/* 导航栏内链接样式（假设导航栏内是<a>标签，可根据实际元素调整） */
+.sidebar a {
+   color: #333; /* 自定义字体颜色，可修改为如red、blue等 */
+   font-size: 16px; /* 自定义字体大小，可修改为如18px等 */
+   text-decoration: none; /* 去除链接下划线，可选 */
+   margin-right: 20px; /* 链接之间的间距，可调整 */
+}
+
+/* 为了避免页面内容被固定的导航栏遮挡，给主要内容区域添加上边距（根据导航栏高度调整） */
+.main-content {
+   margin-top: 200px; /* 假设导航栏高度约 60px，可根据实际调整 */
+}
+
+.project-video {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  margin: 10px 0;
+  border-radius: 8px; /* 新增圆角，与图片样式统一 */
+}

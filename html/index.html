@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>欢迎来到我的主页</title>
+		<link rel="stylesheet" href="../css/home.css" />
+		<link rel="stylesheet" href="../css/base.css" />
+		<link rel="stylesheet" href="../css/index.css" />
+	</head>
+
+	<body>
+		 <div class="page-container" id="homePage">
+		   <div id="main-body">
+			<img src="../img/背景.png" class=background-img alt="背景图" style="opacity: 0.9; filter: brightness(0.5);" />
+			<!-- 在背景图之上的内容区 -->
+			<div class="my-content" style="display: flex; align-items: center; justify-content: center; height: 100%;  position: relative;">	
+				 <!-- 信息 -->
+				<div id="bkground" style="margin-top: -150px;" >
+					 <div class="my-information">
+					 	 <i></i>
+					 	 <h3>Cunxiang&nbsp;Liu</h3>						
+					 	 <h4 style="margin-top: -40px;">生命久如暗室，不妨碍我明写春诗</h4>
+						 <!-- <p>...................</p>
+						 <p>电话：13399858225</p>
+						 <p>邮箱：13399858225@163.com</p>
+					 	 <p>....................</p>
+					 	 <p>毕业学年：2026年</p>
+						 <p>毕业学校：重庆师范大学</p> -->
+
+						<p>........................................</p>
+						
+						 <div class="icons-container">
+  							 <img src="../img/1.png" alt="图标1" class="small-icon">
+ 							 <img src="../img/2.png" alt="图标2" class="small-icon">
+ 							 <img src="../img/3.png" alt="图标3" class="small-icon">
+ 							 <img src="../img/4.png" alt="图标4" class="small-icon">
+
+							 <div class="icon-tooltip" id="icon1Tooltip">
+ 							 	微信：w52910631010  
+ 							 </div>
+
+							 <div class="icon-tooltip" id="icon2Tooltip">
+ 							 	<QQ:1958735461> QQ:1958735461</QQ:1958735461>
+ 							 </div>
+
+							 <div class="icon-tooltip" id="icon3Tooltip">
+ 							 	电话:13399858225
+ 							 </div>
+
+							 <div class="icon-tooltip" id="icon4Tooltip">
+ 							 	邮件:13399858225@163.com
+ 							 </div>
+
+						</div>
+
+
+						<p>........................................</p>
+						<div class="info-item"  style="margin-top: 20px;">
+						 	<span class="info-label">毕业学年：</span>
+						 	<span class="info-content">2026年</span>  
+						</div>
+
+						 <div class="info-item">
+							<span class="info-label">毕业学校：</span>
+							<span class="info-content">重庆师范大学</span>
+						 </div>
+						<p>........................................</p>
+
+						
+						 <p>please click</p>
+					 	 <a href="javascript:;" id="enterBtn">&nbsp;&nbsp;Enter&nbsp;&nbsp;</a>
+						
+			     	</div>
+		     	</div>
+
+			</div>
+		  </div>
+		</div>
+
+		<script>
+        // 获取页面容器和Enter按钮
+         	const homePage = document.getElementById('homePage');
+         	const enterBtn = document.getElementById('enterBtn');
+
+			// 先获取“图标1”的 DOM 元素
+			const icon1 = document.querySelector('.small-icon[alt="图标1"]');
+			// 再获取提示框元素
+			const icon1Tooltip = document.getElementById('icon1Tooltip');
+
+			const icon2 = document.querySelector('.small-icon[alt="图标2"]');
+			const icon2Tooltip = document.getElementById('icon2Tooltip');
+
+			const icon3 = document.querySelector('.small-icon[alt="图标3"]');
+			const icon3Tooltip = document.getElementById('icon3Tooltip');
+
+			const icon4 = document.querySelector('.small-icon[alt="图标4"]');
+			const icon4Tooltip = document.getElementById('icon4Tooltip');
+
+
+         		enterBtn.addEventListener('click', function() {
+            	// 1. 触发当前页右推动画
+           		 homePage.classList.add('slide-out');
+            
+           	 	// 2. 动画执行到一半时跳转（确保过渡连贯，0.3s为动画时长的一半）
+           	 	setTimeout(() => {
+               		 window.location.href = '../html/professional.html';
+           	 	}, 300);
+       	 		});
+
+				// 图标1点击事件 - 显示提示文字
+    		 icon1.addEventListener('click', function(e) {
+     			// 阻止事件冒泡，避免触发document的点击事件
+     			e.stopPropagation();
+    			// 计算提示框位置（在图标正下方）
+     			const rect = icon1.getBoundingClientRect();
+     			const containerRect = document.querySelector('.icons-container').getBoundingClientRect();
+       	 		
+     			icon1Tooltip.style.top = (rect.bottom - containerRect.top + 10) + 'px';
+     			icon1Tooltip.style.left = (rect.left - containerRect.left+300) + 'px';
+     			icon1Tooltip.style.display = 'block';
+		  	})
+
+			// 点击页面其他地方隐藏提示文字
+       	 	document.addEventListener('click', function() {
+       	 		icon1Tooltip.style.display = 'none';
+       	 	});
+
+       	 	// 阻止提示框本身的点击事件冒泡，避免点击提示框时隐藏
+       	 	icon1Tooltip.addEventListener('click', function(e) {
+       	 		e.stopPropagation();
+       	 	});
+
+
+			// 图标2点击事件 - 显示提示文字
+     		icon2.addEventListener('click', function(e) {
+     			e.stopPropagation();
+     			const rect = icon2.getBoundingClientRect();
+     			const containerRect = document.querySelector('.icons-container').getBoundingClientRect();       	 		
+     			icon2Tooltip.style.top = (rect.bottom - containerRect.top + 10) + 'px';
+     			icon2Tooltip.style.left = (rect.left - containerRect.left+300) + 'px';
+     			icon2Tooltip.style.display = 'block';
+			})
+
+			// 点击页面其他地方隐藏提示文字
+       	 	document.addEventListener('click', function() {
+       	 		icon2Tooltip.style.display = 'none';
+       	 	});
+
+       	 	// 阻止提示框本身的点击事件冒泡，避免点击提示框时隐藏
+       	 	icon2Tooltip.addEventListener('click', function(e) {
+       	 		e.stopPropagation();
+       	 	});
+
+
+				// 图标3点击事件 - 显示提示文字
+     		icon3.addEventListener('click', function(e) {
+     			e.stopPropagation();
+     			const rect = icon3.getBoundingClientRect();
+     			const containerRect = document.querySelector('.icons-container').getBoundingClientRect();       	 		
+     			icon3Tooltip.style.top = (rect.bottom - containerRect.top + 10) + 'px';
+     			icon3Tooltip.style.left = (rect.left - containerRect.left+300) + 'px';
+     			icon3Tooltip.style.display = 'block';
+			})
+
+			// 点击页面其他地方隐藏提示文字
+       	 	document.addEventListener('click', function() {
+       	 		icon3Tooltip.style.display = 'none';
+       	 	});
+
+       	 	// 阻止提示框本身的点击事件冒泡，避免点击提示框时隐藏
+       	 	icon3Tooltip.addEventListener('click', function(e) {
+       	 		e.stopPropagation();
+       	 	});
+
+
+				// 图标2点击事件 - 显示提示文字
+    		icon4.addEventListener('click', function(e) {
+     			e.stopPropagation();
+     			const rect = icon4.getBoundingClientRect();
+     			const containerRect = document.querySelector('.icons-container').getBoundingClientRect();       	 		
+     			icon4Tooltip.style.top = (rect.bottom - containerRect.top + 10) + 'px';
+     			icon4Tooltip.style.left = (rect.left - containerRect.left+300) + 'px';
+    			icon4Tooltip.style.display = 'block';
+    		 });
+
+			// 点击页面其他地方隐藏提示文字
+       	 	document.addEventListener('click', function() {
+       	 		icon4Tooltip.style.display = 'none';
+       	 	});
+
+       	 	// 阻止提示框本身的点击事件冒泡，避免点击提示框时隐藏
+       	 	icon4Tooltip.addEventListener('click', function(e) {
+       	 		e.stopPropagation();
+       	 	});
+
+       	 	
+    	</script>
+
+
+
+		<div class="sidebar">			
+			<a href="home.html" class="active">我的主页</a>
+			<a href="professional.html">专业能力</a>
+			<a href="detail.html">兴趣与思考</a>
+			<a href="message.html">留言树屋</a>
+			<!-- <a href="../index.html">封面页</a> -->
+		</div> 
+
+	</body>
+</html>
+
+
+
+
+<!-- //  <div class="my-information">					
+// 						 <h2>你好呀，欢迎走进我的小天地</h2>
+// 						 <p>我是刘村香，现居重庆，目前就读于重庆师范大学电子信息科学与技术专业</p>
+// 						 <p>平时超爱泡在图书馆三楼靠窗的位置，漫步雨后校园嗅闻桂花香</p>
+// 						 <p>来到在这个实际已逾20年，积攒了不少细碎却也值得品味的故事</p>
+// 						 <p>比起冰冷的代码，我更想给它们添点“烟火气”——就像哪怕校园再热闹，也总能找到晒得到太阳的长椅</p>
+// 						 <p>&nbsp;</p>					
+// 				</div> --> 
+				<!-- <a href="detail.html#music"  class="music"><img src="../img/music.png"></a>
+				<a href="detail.html#photo"  class="photo"><img src="../img/photo.png"></a>	
+				<a href="detail.html#reading"  class="reading"><img src="../img/reading.png"></a>
+				<a href="detail.html#sport"  class="sport"><img src="../img/sport.png"></a>--!>

@@ -1,0 +1,279 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "微软雅黑";
+	background: url(../img/背景2.png) no-repeat center center fixed;
+	background-size: cover;
+	overflow-x: hidden; /* 防止横向滚动条 */
+}
+#header {
+	width: 100%;
+}
+#header .message-header {
+	width: 1100px;
+	margin: 0 auto 34px;
+	padding: 24px 36px;
+	background-color: rgba(255, 255, 255, 0.85);
+	border-radius: 0 0 18px 18px;
+	font-family: "微软雅黑";
+	box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+	color: #333;
+	text-align: center;
+}
+#header .message-header h1 {
+	color: #4c7737;
+	font-size: 30px;
+	margin-bottom: 12px;
+}
+#header .message-header p{
+	line-height: 24px;
+	font-size: 16px;
+}
+
+#board1 {
+	width: 1200px;
+	margin: auto;
+	padding: 10px 100px;
+	/* background-color: rgba(255, 255, 255, 0.85); */
+}
+#board1 .form-section {
+	margin: 10px auto;
+	/* background-color: #f7fff2; */
+	background-color: rgba(247, 252, 234, 0.7);
+	border-radius: 20px;
+	padding: 30px 100px;
+	box-shadow: 0 20px 20px rgba(0,0,0,0.1);
+}
+#board1 .form-section h2 {
+	text-align: center;
+	color: #4c7737;
+	font-size: 28px;
+	margin-bottom: 25px;
+}
+#board1 .form-section .message-form{
+	margin: 0 auto;
+	font-size: 18px;
+	line-height: 40px;
+}
+#board1 .form-section .message-form .block1{
+	width: 500px;
+	float: left;
+}
+#board1 .form-section .message-form label {
+	padding: 30px;
+}
+#board1 .form-section .message-form input {
+	width: 335px;
+	margin: 10px auto;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board1 .form-section .message-form textarea {
+	width: 920px;
+	margin-top: 10px;
+	margin-left: 30px;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board1 .form-section .message-form .submit {
+	text-align: center;
+}
+#board1 .form-section .message-form button {
+	margin: 10px auto;
+	padding: 10px 40px;
+	font-size: 26px;
+	color: white;
+	background-color: #8cc269;
+	border: none;
+	border-radius: 20px;
+}
+#board1 .form-section .message-form button:hover {
+	background-color: #6ea24b;
+}
+
+#board2 {
+	width: 1200px;
+	margin: auto;
+	padding: 10px 100px;
+}
+#board2 .form-section {
+	margin: 10px auto;
+	background-color: #f7fff2;
+	/* background-color: rgba(255, 255, 255, 0.9); */
+	border-radius: 20px;
+	padding: 30px 100px;
+	box-shadow: 0 0.4vw 0.8vw rgba(0,0,0,0.1);
+}
+#board2 .form-section h2 {
+	text-align: center;
+	color: #4c7737;
+	font-size: 28px;
+	margin-bottom: 25px;
+}
+#board2 .form-section .info-form{
+	margin: 0 auto;
+	font-size: 18px;
+	line-height: 40px;
+}
+#board2 .form-section .info-form fieldset {
+	border: none;
+	border-top: 2px solid #c9dca6;
+	margin: 20px 0;
+	padding: 20px 0;
+}
+#board2 .form-section .info-form fieldset legend {
+	font-weight: bold;
+	color: #4c7737;
+	font-size: 26px;
+}
+#board2 .form-section .info-form fieldset label {
+	padding: 30px;
+}
+#board2 .form-section .info-form .form1 fieldset .block1{
+	width: 500px;
+	float: left;
+}
+#board2 .form-section .info-form .form1 input {
+	width: 335px;
+	margin: 10px auto;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board2 .form-section .info-form .form1 select {
+	width: 375px;
+	margin: 10px auto;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board2 .form-section .info-form .form2 fieldset p {
+	width: 900px;
+	margin-left: 30px;
+	line-height: 40px;
+	font-size: 18px;
+}
+#board2 .form-section .info-form textarea {
+	width: 920px;
+	margin-top: 10px;
+	margin-left: 30px;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board2 .form-section .info-form select {
+	width: 100%;
+	margin: 10px auto;
+	padding: 20px;
+	font-size: 18px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+}
+#board2 .form-section .info-form .submit {
+	text-align: center;
+}
+#board2 .form-section .info-form button {
+	margin: 10px auto;
+	padding: 10px 40px;
+	font-size: 26px;
+	color: white;
+	background-color: #8cc269;
+	border: none;
+	border-radius: 20px;
+}
+#board2 .form-section .info-form button:hover {
+	background-color: #6ea24b;
+}
+
+#date {
+	width: 1200px;
+	margin: auto;
+	padding: 10px 100px;
+}
+#date .calendar-section {
+	margin: 10px auto;
+	background-color: #f7fff2;
+	/* background-color: rgba(255, 255, 255, 0.9); */
+	border-radius: 20px;
+	padding: 30px 100px;
+	box-shadow: 0 0.4vw 0.8vw rgba(0,0,0,0.1);
+}
+#date .calendar-section h2 {
+	text-align: center;
+	color: #4c7737;
+	font-size: 28px;
+	margin-bottom: 25px;
+}
+#date .calendar-section .calendar-table {
+	width: 100%;
+	border-spacing: 0;
+	/* empty-cells: hide; */
+	text-align: center;
+}
+#date .calendar-section .calendar-table td {
+	border: 1px solid #ccc;
+	background-color: #e0f5e6;
+	padding: 20px;
+	font-size: 16px;
+	color: #333;
+} 
+#date .calendar-section .calendar-table .day {
+	border: 1px solid #ccc;
+	background-color: #c8f9d6;
+} 
+
+
+
+/* 新增导航栏固定和背景样式 */
+.sidebar {
+    position: fixed; /* 固定定位，使其固定在顶部 */
+   top: 0; /* 距离顶部 0 像素 */
+   left: 0; /* 距离左侧 0 像素 */
+   right: 0; /* 距离右侧 0 像素，实现从左到右铺满 */
+   height: 60px; /* 自定义导航栏高度，可根据需求修改，比如80px */
+   background-color: rgba(235, 245, 225, 0.7) !important; /* 透明绿色，rgba 最后一位是透明度，可调整 */
+   z-index: 999; /* 提高层级，避免被其他元素覆盖 */
+   display: flex; /* 用于导航栏内元素布局 */
+   align-items: center; /* 垂直居中导航栏内元素 */
+   padding: 0 20px; /* 导航栏内左右内边距，可调整 */
+}
+/* 导航栏内链接样式（假设导航栏内是<a>标签，可根据实际元素调整） */
+.sidebar a {
+   color: #ffffff; /* 自定义字体颜色，可修改为如red、blue等 */
+   font-size: 16px; /* 自定义字体大小，可修改为如18px等 */
+   text-decoration: none; /* 去除链接下划线，可选 */
+   margin-right: 20px; /* 链接之间的间距，可调整 */
+}
+
+/* 为了避免页面内容被固定的导航栏遮挡，给主要内容区域添加上边距（根据导航栏高度调整） */
+.main-content {
+   margin-top: 200px; /* 假设导航栏高度约 60px，可根据实际调整 */
+}
+
+
+
+/* 新增：为提交按钮容器添加定位，作为“查看更多”的参考 */
+.submit-wrapper {
+	position: relative; /* 父容器相对定位，子元素绝对定位基于此 */
+	padding-bottom: 30px; /* 预留空间放“查看更多”，避免文字超出板块 */
+}
+/* 新增：“查看更多>>”样式 */
+view-more {
+	position: absolute; /* 绝对定位到右下角 */
+	right: 0; /* 靠右对齐 */
+	bottom: 5px; /* 距离底部5px，确保在板块内 */
+	color: #4c7737; /* 匹配页面绿色主题，可根据需求调整 */
+	cursor: pointer; /* 鼠标悬浮显示指针，提示可点击 */
+	text-decoration: underline; /* 下划线提示可交互 */
+	font-size: 16px; /* 与表单文字大小协调 */
+	}
+.view-more:hover {
+	color: #6ea24b; /* hover时变色，增强交互反馈 */
+}
