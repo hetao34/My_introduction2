@@ -160,9 +160,39 @@ body {
 }
 
 .project-video {
-  width: 100%;
+  /* width: 100%;
   max-height: 300px;
-  object-fit: contain;
-  margin: 10px 0;
+  object-fit: contain; */
+  /* margin-top: 0; */
   border-radius: 8px; /* 新增圆角，与图片样式统一 */
+}
+
+
+.media-container {
+    display: flex;
+    gap: 20px; /* 视频和图片之间的间距 */
+    margin-top: 15px;
+    flex-wrap: wrap; /* 屏幕较小时自动换行 */
+}
+/* 图片容器占比 */
+.photos-container {
+    flex: 1;
+    min-width: 100px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 20px ; /* 图片之间的间距 */
+}
+
+/* 图片基础样式 */
+/* .custom-img {
+    border: 1px solid #eee;
+    border-radius: 4px;
+    object-fit: cover; /* 保持比例填充 
+} */
+
+.media-row {
+  display: flex; /* 开启 Flex 布局，子元素默认横向排列 */
+  align-items: flex-start; /* 垂直方向上顶端对齐 */
+  gap: 60px; /* 视频和照片容器之间的间距，可根据需要调整 */
 }

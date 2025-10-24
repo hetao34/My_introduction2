@@ -120,9 +120,12 @@
 				<div class="project-item">
 					<h3>🌾项目经验</h3>					
 						<div class="skill-card">
-							<h4>个人作品集网站</h4>
-							<p class="project-time">2025年9月 - 2025年9月</p>
-							<p class="project-desc">●独立设计并开发的个人展示网站，采用响应式布局，实现了作品展示、个人介绍等功能，使用 Vue 框架和 Tailwind CSS 构建。</p>
+							<h4 style="display: flex; justify-content: space-between; align-items: center; margin: 0; padding: 0;">
+  								 <span>2025年9月-2025年9月</span> <!-- 第一部分：靠左 -->
+  								 <span>个人介绍网站</span> <!-- 第二部分：居中 -->
+  								 <span>独立设计</span> <!-- 第三部分：靠右 -->
+							 </h4>
+							<p class="project-desc">•独立设计并开发的个人展示网站，采用响应式布局，实现了作品展示、个人介绍等功能，使用 Vue 框架和 Tailwind CSS 构建。</p>
 							<div class="project-tech">
 								<span>技术栈： 原生HTML5、CSS3（含Flexbox/Grid布局）和原生JavaScript</span>
 								<span>CSS动画</span>
@@ -135,11 +138,10 @@
   								 <span>2024年10月-2025年1月</span> <!-- 第一部分：靠左 -->
   								 <span>STM32自动化编译下载与GUI工具开发</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
-							 </h4>							
-							 <p class="project-time">2024年10月-2025年1月</p>
-							 <p class="project-desc">●通过将PyCharm与开源工具链GCC结合，开发了一个图形化界面工具，实现单片机程序的编译、下载一体化流程，提升开发效率并降低学习成本。</p>
-							 <p class="project-desc">●解决头文件路径缺失、链接脚本引用失败、HAL库与GCC编译器的兼容性问题，优化了OpenOCD命令参数问题，实现从源码到.bin可执行镜像的完整构建流程，并集成 脚本提升开发效率，支持一键编译与错误检测。</p>
-							 <p class="project-desc">●掌握了嵌入式开发工具链的集成方法、PyQt5多线程编程技巧，以及硬件调试与故障排查能力，简化编译下载过程，将时间减少约50%，并支持实时进度监控和问题反馈。</p>				
+							 </h4>						
+							 <p class="project-desc">•通过将PyCharm与开源工具链GCC结合，开发了一个图形化界面工具，实现单片机程序的编译、下载一体化流程，提升开发效率并降低学习成本。</p>
+							 <p class="project-desc">•解决头文件路径缺失、链接脚本引用失败、HAL库与GCC编译器的兼容性问题，优化了OpenOCD命令参数问题，实现从源码到.bin可执行镜像的完整构建流程，并集成 脚本提升开发效率，支持一键编译与错误检测。</p>
+							 <p class="project-desc">•掌握了嵌入式开发工具链的集成方法、PyQt5多线程编程技巧，以及硬件调试与故障排查能力，简化编译下载过程，将时间减少约50%，并支持实时进度监控和问题反馈。</p>				
 							<div class="project-tech">
 								<span>技术栈：基于Python的PyQt5框架构建桌面GUI，通过多线程管理和子进程调用，集成GCC编译工具链与OpenOCD下载器，实现了一套完整的STM32单片机程序一键编译烧录自动化流程。</span>	
 							</div>
@@ -151,23 +153,50 @@
   								 <span>基于FLIR ONE的热量评估系统</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
 							 </h4>
-							<p class="project-time">2025年3月 - 2025年6月</p>
-							<p class="project-desc">●使用Java基于FLIR ONE SDK和实现红外图像处理并开发支持触摸交互，实现实时图像流处理、多模式（红外/MSX/可见光）显示、触摸点温度测量及数据保存功能 。</p>
-							<p class="project-desc">●项目中重点解决了热图像实时流下的帧定格稳定性、触摸坐标与热力数据的精确映射等关键技术难题，确保了测温功能的准确性与用户体验的流畅性。</p>
-							<p class="project-desc">●开发热成像数据自动化分析系统，负责实现移动端图像采集与电脑端程序联动，解决了移动端与桌面端之间的图像无损传输协议问题，并优化了OCR模型对温度数据的提取精度，确保了热量消耗等关键指标计算的准确性。</p>
-							<p class="project-desc">●深入掌握了嵌入式SDK集成、多线程同步机制以及高性能图像处理技术，提升了在复杂硬件协同场景下的开发与问题解决能力。</p>
+							<p class="project-desc">•使用Java基于FLIR ONE SDK和实现红外图像处理并开发支持触摸交互，实现实时图像流处理、多模式（红外/MSX/可见光）显示、触摸点温度测量及数据保存功能 。</p>
+							<p class="project-desc">•项目中重点解决了热图像实时流下的帧定格稳定性、触摸坐标与热力数据的精确映射等关键技术难题，确保了测温功能的准确性与用户体验的流畅性。</p>
+							<p class="project-desc">•开发热成像数据自动化分析系统，负责实现移动端图像采集与电脑端程序联动，解决了移动端与桌面端之间的图像无损传输协议问题，并优化了OCR模型对温度数据的提取精度，确保了热量消耗等关键指标计算的准确性。</p>
+							<p class="project-desc">•深入掌握了嵌入式SDK集成、多线程同步机制以及高性能图像处理技术，提升了在复杂硬件协同场景下的开发与问题解决能力。</p>
+
 							<div class="project-tech">
-								<span>技术栈：Android开发、FLIR SDK集成、多线程编程及Java/Python双语言</span>								
+								<span>技术栈：Android开发、FLIR SDK集成、多线程编程及Java/Python双语言</span>										
 							</div>
 
-							<!-- 视频 -->
-							 <div class="project-video" style="margin-top: 15px;">
-								<video controls style="max-width: 100%;max-width: auto; height: 300px; border-radius: 4px; border: 1px solid #eee;">
-									<source src="../video1/红外检测.mp4" type="video/mp4">
-									您的浏览器不支持视频播放
-								</video>
-								<p style="margin-top: 8px; font-size: 0.9em; color: #666;">网站功能演示视频：展示响应式布局及交互效果</p>
-							</div>
+							<!-- 添加media-row容器包裹视频和图片 -->
+							<div class="media-row">
+								<div class="project-video" style="margin-top: 15px;">
+									<video controls style="max-width: 100%; max-width: auto; height: 300px; border-radius: 4px; border: 1px solid #eee;">
+										<source src="../video1/红外检测.mp4" type="video/mp4">
+										您的浏览器不支持视频播放
+									</video>
+									<p style="margin-top: 8px; font-size: 0.9em; color: #666;">网站功能演示视频：展示响应式布局及交互效果</p>
+								</div>
+
+								<!-- 照片容器 -->
+								<div class="photos-container">
+									<img src="../img/雏鹰计划照片.jpg" alt="雏鹰计划照片" class="custom-img"
+									style="width: 220px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">							
+								</div>
+
+								<!-- <div class="photos-container">
+									<img src="../img/红外流.jpg" alt="红外流程图" class="custom-img"
+									style="width: 150px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">
+								</div> -->
+
+								<div class="photos-container">
+									<img src="../img/红外笔记.jpg" alt="红外笔记" class="custom-img"
+									style="width: 200px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">
+								</div>
+
+								<div class="photos-container">
+									<img src="../img/专利申请受理书.png" alt="专利申请受理书" class="custom-img"
+									style="width: 220px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">
+
+									<span>截至2025年10月已经对该项目专利初步审核通过</span>
+									<a href="https://mp.weixin.qq.com/s/Sv8vwIkcWl6Eefcx_YN6Fw">更多详细</a>
+								</div>
+
+                            </div>		
 						</div>
 					
 						<div class="skill-card">							
@@ -176,11 +205,11 @@
   								 <span>面向物理实验的数据采集与分析APP开发</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
 							</h4>
-							<p class="project-time">2024年6月-2025年9月</p>
-							<p class="project-desc">●使用Java独立设计并实现通过蓝牙BLE通信模块进行实时数据采集与处理，并集成进行图表绘制、视频播放、数据拟合及语音交互，支持双向预测与数据导入导出，实现丰富教具体验。</p>
-							<p class="project-desc">●通过优化Websocket重连机制与音频缓冲及资源释放等处理，解决了长文本TTS合成中的连接超时（假死）与播放中断问题，确保系统在复杂网络环境下的可靠性。</p>
-							<p class="project-desc">●妥善处理了蓝牙数据接收、UI刷新、网络请求等多线程环境下的数据同步与线程安全问题，确保了应用流畅运行，未出现数据错乱或崩溃。</p>
-							<p class="project-desc">●成功将抽象的物理定律转化为直观的交互体验，实现了实验数据的数字化、自动化处理与智能化解读。项目代码结构清晰、模块化程度高，具备良好的可维护性和扩展性。</p>										
+							
+							<p class="project-desc">•使用Java独立设计并实现通过蓝牙BLE通信模块进行实时数据采集与处理，并集成进行图表绘制、视频播放、数据拟合及语音交互，支持双向预测与数据导入导出，实现丰富教具体验。</p>
+							<p class="project-desc">•通过优化Websocket重连机制与音频缓冲及资源释放等处理，解决了长文本TTS合成中的连接超时（假死）与播放中断问题，确保系统在复杂网络环境下的可靠性。</p>
+							<p class="project-desc">•妥善处理了蓝牙数据接收、UI刷新、网络请求等多线程环境下的数据同步与线程安全问题，确保了应用流畅运行，未出现数据错乱或崩溃。</p>
+							<p class="project-desc">•成功将抽象的物理定律转化为直观的交互体验，实现了实验数据的数字化、自动化处理与智能化解读。项目代码结构清晰、模块化程度高，具备良好的可维护性和扩展性。</p>										
 							<div class="project-tech">
 								<span>技术栈：Android应用开发、蓝牙BLE通信协议、自定义View图表绘制、WebSocket长连接、OkHttp网络框架、讯飞TTS语音合成与IAT语音听写SDK、Spark大模型API集成，以及AudioTrack/AudioRecord原生音频处理。/span>
 								<span>Redux</span>
