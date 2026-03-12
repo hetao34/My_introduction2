@@ -138,10 +138,12 @@
   								 <span>2024年10月-2025年1月</span> <!-- 第一部分：靠左 -->
   								 <span>STM32自动化编译下载与GUI工具开发</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
-							 </h4>						
+							 </h4>			
+							<p class="project-desc">•通过硬件软件和</p>											 
 							 <p class="project-desc">•通过将PyCharm与开源工具链GCC结合，开发了一个图形化界面工具，实现单片机程序的编译、下载一体化流程，提升开发效率并降低学习成本。</p>
 							 <p class="project-desc">•解决头文件路径缺失、链接脚本引用失败、HAL库与GCC编译器的兼容性问题，优化了OpenOCD命令参数问题，实现从源码到.bin可执行镜像的完整构建流程，并集成 脚本提升开发效率，支持一键编译与错误检测。</p>
-							 <p class="project-desc">•掌握了嵌入式开发工具链的集成方法、PyQt5多线程编程技巧，以及硬件调试与故障排查能力，简化编译下载过程，将时间减少约50%，并支持实时进度监控和问题反馈。</p>				
+							 <p class="project-desc">•掌握了嵌入式开发工具链的集成方法、PyQt5多线程编程技巧，以及硬件调试与故障排查能力，简化编译下载过程，将时间减少约50%，并支持实时进度监控和问题反馈。</p>	
+						
 							<div class="project-tech">
 								<span>技术栈：基于Python的PyQt5框架构建桌面GUI，通过多线程管理和子进程调用，集成GCC编译工具链与OpenOCD下载器，实现了一套完整的STM32单片机程序一键编译烧录自动化流程。</span>	
 							</div>
@@ -153,11 +155,28 @@
   								 <span>基于FLIR ONE的热量评估系统</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
 							 </h4>
-							<p class="project-desc">•使用Java基于FLIR ONE SDK和实现红外图像处理并开发支持触摸交互，实现实时图像流处理、多模式（红外/MSX/可见光）显示、触摸点温度测量及数据保存功能 。</p>
-							<p class="project-desc">•项目中重点解决了热图像实时流下的帧定格稳定性、触摸坐标与热力数据的精确映射等关键技术难题，确保了测温功能的准确性与用户体验的流畅性。</p>
-							<p class="project-desc">•开发热成像数据自动化分析系统，负责实现移动端图像采集与电脑端程序联动，解决了移动端与桌面端之间的图像无损传输协议问题，并优化了OCR模型对温度数据的提取精度，确保了热量消耗等关键指标计算的准确性。</p>
-							<p class="project-desc">•深入掌握了嵌入式SDK集成、多线程同步机制以及高性能图像处理技术，提升了在复杂硬件协同场景下的开发与问题解决能力。</p>
+							<h4>项目目标：</h4>
+							<p class="project-desc">为解决热成像APP功能单一，无法将图像数据与患者信息进行绑定，难以融入实际项目流程的问题，设计一套能够实时采集人体热成像数据、精确测量温度、记录患者信息并支持远程操控的移动端解决方案</p>		
+							
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>									
+							<h4>核心功能：</h4>
+							<p class="project-desc">•实现显示红外、MSX、可见光三种模式图像，支持触摸点温度测量</p>
+							<p class="project-desc">•患者信息（姓名/性别/年龄）录入并于截图自动绑定命名</p>
+							<p class="project-desc">•PYthon桌面端通过HTTP远程触发拍照，实现跨平台控制/p>
+							<p class="project-desc">•保证系统在连续运行下的稳定性与实时性 </p>
+							<p class="project-desc">  </p>
+							
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+							<h4>架构设计：</h4>
+ 							<p class="project-desc">•采用分层架构（硬件交互层、数据处理层、业务逻辑层、UI层）</p>
+							<p class="project-desc">   </p>
 
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+							<h4>技术选型与取舍：  </h4>
+							<p class="project-desc">•FLIR ONE：作为市场上主流手机热成像硬件，SDK提供完善图像融合、测温接口等，同时支持Android USB直连，在成本、精度、重量、使用等方面具有显著优势 </p>
+							<p class="project-desc">•温度矩阵每20帧计算一次并以2×2个像素保留一个采样点进行降采样率，平衡性能与精度 </p>
+							<p class="project-desc">•采用原生接口实现HTTP服务，python客户端使用Tkinter+requests  </p>
+							<p class="project-desc">•自研PermissionHandler统一管理权限，避免第三方库冗余。</p>
 							<div class="project-tech">
 								<span>技术栈：Android开发、FLIR SDK集成、多线程编程及Java/Python双语言</span>										
 							</div>
@@ -169,7 +188,7 @@
 										<source src="../video1/红外检测.mp4" type="video/mp4">
 										您的浏览器不支持视频播放
 									</video>
-									<p style="margin-top: 8px; font-size: 0.9em; color: #666;">网站功能演示视频：展示响应式布局及交互效果</p>
+									<p style="margin-top: 8px; font-size: 0.9em; color: #666;">功能演示视频：展示响应式布局及交互效果</p>
 								</div>
 
 								<!-- 照片容器 -->
@@ -205,24 +224,66 @@
   								 <span>面向物理实验的数据采集与分析APP开发</span> <!-- 第二部分：居中 -->
   								 <span>独立设计</span> <!-- 第三部分：靠右 -->
 							</h4>
-							
-							<p class="project-desc">•使用Java独立设计并实现通过蓝牙BLE通信模块进行实时数据采集与处理，并集成进行图表绘制、视频播放、数据拟合及语音交互，支持双向预测与数据导入导出，实现丰富教具体验。</p>
-							<p class="project-desc">•通过优化Websocket重连机制与音频缓冲及资源释放等处理，解决了长文本TTS合成中的连接超时（假死）与播放中断问题，确保系统在复杂网络环境下的可靠性。</p>
-							<p class="project-desc">•妥善处理了蓝牙数据接收、UI刷新、网络请求等多线程环境下的数据同步与线程安全问题，确保了应用流畅运行，未出现数据错乱或崩溃。</p>
-							<p class="project-desc">•成功将抽象的物理定律转化为直观的交互体验，实现了实验数据的数字化、自动化处理与智能化解读。项目代码结构清晰、模块化程度高，具备良好的可维护性和扩展性。</p>										
+
+							<h4>项目目标：  </h4>
+							<p class="project-desc">本系统是一套专为物理教学设计的智能化实验设备，由硬件采集装置与Android教学助手APP组成，旨在通过实时数据采集、可视化分析与智能交互，</p>
+							<p class="project-desc">         帮助学生直观验证光强与距离的平方反比定律，将抽象物理规律转化为可动手探究的实验过程。  </p>
+							<p class="project-desc">   </p>
+
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+							<h4>核心功能：   </h4>
+							<p class="project-desc">•蓝牙通信与稳定性优化：通过GATT回调接收主控板发送的字节流，解析得到光照值与距离值并进行广播  </p>
+							<p class="project-desc">•心跳监测与自动重连机制：监督超时机制，在应用层定时读取RSSI值，若发现“假死”链接或意外断开时，采用指数退避策略自动重连，保存最后一次成功链接设备，并重新查找自动重连 </p>
+							<p class="project-desc">•可视化与交互：根据蓝牙发送得到的数据自动进行绘制散点图与去实现，  </p>
+							<p class="project-desc">   </p>
+
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+							<h4>系统架构： </h4>						
+							<p class="project-desc"> •硬件层： Pyboard主控 + 光敏电阻 + 超声波模块，负责采集原始数据，通过BLE蓝牙发送</p>
+							<p class="project-desc"> •传输层：低功耗蓝牙协议，硬件作为GATT服务器，APP作为客户端，实时接收数据帧 </p>
+							<p class="project-desc"> •软件层以Android APP分为三大模块（针对教学三要素设计）</p>
+							<p class="project-desc">       1、导学模块：VideoView嵌入教学视频，配合MediaController提供实验基础认知 </p>
+							<p class="project-desc">       2、测算模块：广播接收器处理蓝牙数据，Canvas绘制动态图标，实现坐标轴范围实时变化，最小二乘法拟合数据关系，支持双向预测与数据导出/导入 </p>
+							<p class="project-desc">       3、答疑模块：集成讯飞在线啊TTS与IAT，实现语音播报与语音输入，对接星火模型API，构建AI答疑室 </p>		
+							<p class="project-desc">   </p>
+
+							<p class="project-desc">--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------</p>
+							<h4>技术选型与工程考量：  </h4>	
+							<p class="project-desc">•BIE蓝牙与经典蓝牙：考虑到实际教学环境，选择成本低、低功耗蓝牙，支撑整节课的实验连续性  </p>
+							<p class="project-desc">•讯飞语音服务：基于免费额度、可使用离线资源采用WebSocket接入，配合“缓冲+整段播放” 策略解决长文本合成卡顿</p>
+							<p class="project-desc">•数据格式：选用CSV，兼容Origion、Excel等专业软件分析，无需额外库便于学生课后深入分析  </p>
+							<p class="project-desc">   </p>									
 							<div class="project-tech">
 								<span>技术栈：Android应用开发、蓝牙BLE通信协议、自定义View图表绘制、WebSocket长连接、OkHttp网络框架、讯飞TTS语音合成与IAT语音听写SDK、Spark大模型API集成，以及AudioTrack/AudioRecord原生音频处理。/span>
 								<span>Redux</span>
 								<span>Webpack</span>
 							</div>
 							<!-- 视频 -->
-							 <div class="project-video" style="margin-top: 15px;">
-								<video controls style="max-width: 100%;max-width: 550px; height: auto; border-radius: 4px; border: 1px solid #eee;">
-									<source src="../video/面向物理实验的数据采集与分析APP开发.mp4" type="video/mp4">
-									您的浏览器不支持视频播放
-								</video>
-								<p style="margin-top: 8px; font-size: 0.9em; color: #666;">该项目演示视频：展示实际交互效果</p>
-							</div>							
+							 <div class="media-row">
+								 <div class="project-video" style="margin-top: 15px;">
+									<video controls style="max-width: 100%;max-width: 550px; height: auto; border-radius: 4px; border: 1px solid #eee;">
+										<source src="../video/面向物理实验的数据采集与分析APP开发.mp4" type="video/mp4">
+										您的浏览器不支持视频播放
+										<p style="margin-top: 8px; font-size: 0.9em; color: #666;">功能演示视频：展示响应式布局及交互效果</p>
+									</video>
+								 </div>
+
+									<!-- 照片容器 -->
+								<div class="photos-container">
+									<img src="../img/导学基础.png" alt="基础导学" class="custom-img"
+									style="width: 220px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">							
+								</div>
+
+								<div class="photos-container">
+									<img src="../img/数据测算与分析.png" alt="数据测算与分析" class="custom-img"
+									style="width: 220px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">							
+								</div>
+
+								<div class="photos-container">
+									<img src="../img/AI智能答疑室.png" alt="AI智能答疑室" class="custom-img"
+									style="width: 220px; height: auto; border: 1px solid #e8edd7; border-radius: 4px;">							
+								</div>
+							</div>					
 						</div>
 					</div>
 				</div>
@@ -233,17 +294,27 @@
 					<h3>🏆证书与荣誉</h3>
 					<ul class="skill-card">
 						<li>
-							<span class="cert-name">中国机器人与人工智能国家二等奖（2025）</span>
+							<span class="cert-name">中国机器人与人工智能国家二等奖</span>
 							<span class="cert-date">2025年8月</span>
 						</li>
 
 						<li>
-							<span class="cert-name">重庆师范大学电子科技竞赛校级三等奖（2023）</span>
+							<span class="cert-name">“毕昇杯”全国大学生电子设计竞赛三等奖</span>
+							<span class="cert-date">2025年12月</span>
+						</li>
+
+						<li>
+							<span class="cert-name">重庆市大学生创新方法大赛三等奖</span>
+							<span class="cert-date">2025年12月</span>
+						</li>
+
+						<li>
+							<span class="cert-name">重庆师范大学电子科技竞赛校级三等奖</span>
 							<span class="cert-date">2023年5月</span>
 						</li>
 
 						<li>
-							<span class="cert-name">参加中国大学生电子设计大赛（2025）</span>
+							<span class="cert-name">参加中国大学生电子设计大赛</span>
 							<span class="cert-date">2025年6月</span>
 						</li>
 
@@ -258,6 +329,12 @@
  						<div class="image-track">
 
 							<img src="../img/第27届中国机器人与人工智能大赛国家级二等奖.png" alt="第27届中国机器人与人工智能大赛国家级二等奖" 
+             		 		style="width: 200px; height: auto; border: 1px solid #eee; border-radius: 4px;">
+
+							<img src="../img/“毕昇杯”全国大学生电子设计竞赛三等奖.jpg" alt="第27届中国机器人与人工智能大赛国家级二等奖" 
+             		 		style="width: 200px; height: auto; border: 1px solid #eee; border-radius: 4px;">
+
+							<img src="../img/重庆市大学生创新方法大赛三等奖.jpg" alt="第27届中国机器人与人工智能大赛国家级二等奖" 
              		 		style="width: 200px; height: auto; border: 1px solid #eee; border-radius: 4px;">
 
 							<img src="../img/第27届中国机器人与人工智能大赛省级二等奖.jpg" alt="第27届中国机器人与人工智能大赛国家级二等奖" 
@@ -283,7 +360,7 @@
 
 				</div>
 
-				<!-- 实习 -->
+				<!-- 实习
 				<div class="project-item">
 					<h3>✨实习</h3>
 					<ul class="skill-card">2025年9月-目前
@@ -291,7 +368,7 @@
 
 						<li>期待一下吧......<li>
 					</ul>	
-				</div>
+				</div> -->
 
 			</div>
 		</div>
